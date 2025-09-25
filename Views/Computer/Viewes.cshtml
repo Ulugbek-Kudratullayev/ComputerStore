@@ -1,0 +1,30 @@
+﻿@using ComputerStore.ViewModels
+@model ComputerViewModel
+
+@{
+    <h1>Update</h1>
+    <form asp-action="UpdateComputer" method="post">
+        <div class="mb-3">
+            <label for="Id" class="form-label">Id</label>
+            <input type="text" class="form-control" id="Id" asp-for="Id" readonly>
+        </div>
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="Name" asp-for="Name">
+        </div>
+        <div class="mb-3">
+            <label for="Brand" class="form-label">Brand</label>
+            <input type="text" class="form-control" id="Brand" asp-for="Brand">
+        </div>
+        <div class="mb-3">
+            <label for="Price" class="form-label">Price</label>
+            <input type="number" class="form-control" id="Price" asp-for="Price">
+        </div>
+        <div class="mb-3">
+            <label for="Description" class="form-label">Description</label>
+            <input type="text" class="form-control" id="Description" asp-for="Description">
+        </div>
+        <button type="submit" class="btn btn-primary">Update</button>
+        <button type="submit" class="btn btn-danger" asp-action="Delete" asp-controller="Computer">Delete</button>
+    </form>
+}
